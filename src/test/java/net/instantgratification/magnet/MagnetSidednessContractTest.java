@@ -1,10 +1,12 @@
 // Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.magnet;
 
+import net.minecraft.server.level.ServerPlayer;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import java.io.IOException;
+import java.lang.reflect.Field;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -107,5 +109,33 @@ class MagnetSidednessContractTest {
         String commonJson = Files.readString(commonMixinsPath, StandardCharsets.UTF_8);
         assertTrue(commonJson.contains("PlayerMixin"), "PlayerMixin must be registered in magnet.mixins.json");
         assertTrue(commonJson.contains("MixinEntity"), "MixinEntity must be registered in magnet.mixins.json");
+    }
+
+    @Test
+    @DisplayName("Pillar 5: Server-Side Primacy & Vanilla-Client Compatibility Contracts")
+    void testServerSidePrimacyVanillaCompatContracts() throws Exception {
+        assertFalse(MagnetMod.syncMagnetState(null, true),
+                "syncMagnetState must safely return false for null player");
+
+        Field theUnsafe = sun.misc.Unsafe.class.getDeclaredField("theUnsafe");
+        theUnsafe.setAccessible(true);
+        sun.misc.Unsafe unsafe = (sun.misc.Unsafe) theUnsafe.get(null);
+        ServerPlayer fakePlayer = (ServerPlayer) unsafe.allocateInstance(ServerPlayer.class);
+        assertFalse(MagnetMod.syncMagnetState(fakePlayer, false),
+                "syncMagnetState must safely return false when player.connection is null");
+
+        Path magnetModPath = Paths.get("src/main/java/net/instantgratification/magnet/MagnetMod.java");
+        assertTrue(Files.exists(magnetModPath), "MagnetMod.java must exist");
+        String magnetModSource = Files.readString(magnetModPath, StandardCharsets.UTF_8);
+        assertTrue(magnetModSource.contains("ServerPlayNetworking.canSend("),
+                "MagnetMod.java must guard S2C sends with ServerPlayNetworking.canSend(");
+        assertTrue(magnetModSource.contains("ServerPlayNetworking.send("),
+                "MagnetMod.java must call ServerPlayNetworking.send( inside syncMagnetState");
+
+        Path playerMixinPath = Paths.get("src/main/java/net/instantgratification/magnet/mixin/PlayerMixin.java");
+        assertTrue(Files.exists(playerMixinPath), "PlayerMixin.java must exist");
+        String playerMixinSource = Files.readString(playerMixinPath, StandardCharsets.UTF_8);
+        assertFalse(playerMixinSource.contains("ServerPlayNetworking.send("),
+                "PlayerMixin.java must delegate S2C sync to MagnetMod.syncMagnetState instead of calling ServerPlayNetworking.send(");
     }
 }
