@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.0.3+1.21.1] - 2026-12-03
+
+### Fixed
+- **Vanilla-Client Server Join Sync**: Guarded toggle state network synchronization (`MagnetTogglePayload`) with `ServerPlayNetworking.canSend` so unmodded vanilla clients can join, respawn, and toggle magnet state cleanly on dedicated servers without channel errors while modded clients retain keybind/HUD sync.
+- **Legacy GameRule Category Fallback**: Replaced bare `Component.translatable` in `ModGameRules.MAGNET_CATEGORY` with `Component.translatableWithFallback` so unmodded vanilla clients render `"Magnet, Let me get that!"` cleanly.
+
 ## [1.0.2+1.21.1] - 2026-12-03
 
 ### Changed

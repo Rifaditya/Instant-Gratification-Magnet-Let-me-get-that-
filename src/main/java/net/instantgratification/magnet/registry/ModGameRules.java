@@ -13,7 +13,7 @@ import net.minecraft.world.level.Level;
 public class ModGameRules {
 
     public static final CustomGameRuleCategory MAGNET_CATEGORY = DynamicGameRuleManager
-            .registerCategory(ResourceLocation.fromNamespaceAndPath(MagnetMod.MOD_ID, "magnet_category"), Component.translatable("gamerule.category.magnet.magnet_category"));
+            .registerCategory(ResourceLocation.fromNamespaceAndPath(MagnetMod.MOD_ID, "magnet_category"), Component.translatableWithFallback("gamerule.category.magnet.magnet_category", "Magnet, Let me get that!"));
 
     public static GameRules.Key<GameRules.BooleanValue> MAGNET_ENABLED;
     public static GameRules.Key<GameRules.IntegerValue> MAGNET_RANGE;

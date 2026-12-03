@@ -15,8 +15,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import net.instantgratification.magnet.IMagnetPlayer;
 import net.minecraft.server.level.ServerPlayer;
-import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
-import net.instantgratification.magnet.MagnetTogglePayload;
+import net.instantgratification.magnet.MagnetMod;
 
 @Mixin(Player.class)
 public class PlayerMixin implements IMagnetPlayer {
@@ -54,13 +53,9 @@ public class PlayerMixin implements IMagnetPlayer {
 
     @Unique
     private void ig_magnet$syncToClient() {
-        if ((Object) this instanceof ServerPlayer serverPlayer) {
-            if (serverPlayer.connection != null) {
-                try {
-                    net.instantgratification.magnet.MagnetDebugLogger.log("PlayerMixin: Syncing state to client %s (%s) value=%b", serverPlayer.getScoreboardName(), serverPlayer.getUUID(), this.ig_magnet$isMagnetEnabled());
-                    ServerPlayNetworking.send(serverPlayer, new MagnetTogglePayload(this.ig_magnet$isMagnetEnabled()));
-                } catch (Exception ignored) {}
-            }
+        if ((Object) this instanceof ServerPlayer serverPlayer && serverPlayer.connection != null) {
+            net.instantgratification.magnet.MagnetDebugLogger.log("PlayerMixin: Syncing state to client %s (%s) value=%b", serverPlayer.getScoreboardName(), serverPlayer.getUUID(), this.ig_magnet$isMagnetEnabled());
+            MagnetMod.syncMagnetState(serverPlayer, this.ig_magnet$isMagnetEnabled());
         }
     }
 
