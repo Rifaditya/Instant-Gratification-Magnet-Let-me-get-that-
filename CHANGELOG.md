@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.0.2+1.20.1] - 2026-12-03
+
+### Changed
+- **Universal Command Suite Migration**: Migrated `/magnet` and `/ig_magnet` to DasikLibrary's `ModCommandDispatcher`, `UniversalCommandRegistry`, and `GameRuleCommandBridge`, adding `help`, `status`, `get`, `set`, `reset`, and `reload` subcommands with 2-way `MagnetConfig` persistence and live world `GameRules` synchronization.
+
+### Fixed
+- **Admin Permission Guard**: Restricted `/magnet debug log` and `/ig_magnet debug log` to `LEVEL_GAMEMASTERS` (OPs) while preserving `LEVEL_ALL` access for `toggle` and read-only `debug` diagnostics.
+- **Vanilla-Client Toggle Feedback**: Replaced bare `Component.translatable` calls in `toggle` with `Component.translatableWithFallback` so unmodded vanilla clients render readable status messages.
+
 ## [1.0.1+1.20.1] - 2026-10-23
 
 ### Fixed

@@ -4,6 +4,7 @@ package net.instantgratification.magnet.config;
 import java.nio.file.Path;
 import net.dasik.social.api.config.ConfigHelper;
 import net.dasik.social.api.config.ConfigOption;
+import net.fabricmc.loader.api.FabricLoader;
 import net.instantgratification.magnet.MagnetMod;
 
 public class MagnetConfig {
@@ -78,6 +79,13 @@ public class MagnetConfig {
     public static synchronized void save() {
         if (CONFIG_PATH == null) return;
         ConfigHelper.save(CONFIG_PATH, INSTANCE, MagnetMod.LOGGER);
+    }
+
+    public static synchronized void reload() {
+        Path configDir = (CONFIG_PATH != null && CONFIG_PATH.getParent() != null)
+                ? CONFIG_PATH.getParent()
+                : FabricLoader.getInstance().getConfigDir();
+        load(configDir);
     }
 
     public static MagnetConfig get() {
