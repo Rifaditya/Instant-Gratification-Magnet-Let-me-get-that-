@@ -5,6 +5,7 @@ Open this file in your editor and change `[ ]` to `[x]` when you publish a versi
 
 ## 🚀 Published & Backlog Queue
 
+- [ ] **Magnet 1.3.19+26.3** - Migrate Command Suite to Universal Brigadier Command Framework (BL-MAG-004)
 - [x] **1.3.18+26.3** (2026-10-23) - - **Crash Fix**: Corrected PlayerMixin injection target descriptor on Level.getEntities to resolve startup player initialization crash.
 - [x] **1.3.17+26.3** (SUPERSEDED) (2026-10-20) - - **Velocity Synchronization**: Restored `entity.hurtMarked = true;` during item pull vectors. - - **Runtime Safety**: Purged `ModVersionGuard` reflection in compliance with Knot ClassLoader runtime safety. - - **Metadata & Build**: Aligned Modrinth metadata in `fabric.mod.json` and enabled 4-point archive sync.
 - [x] **1.3.16+26.3** (2026-10-18) - SUPERSEDED (crashed on startup due to legacy ModVersionGuard reflection; superseded by 1.3.17+26.3)
