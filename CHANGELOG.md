@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.20+26.3] - 2026-12-03
+
+### Fixed
+- **Vanilla-Client Server Join Sync**: Guarded toggle state network synchronization (`MagnetTogglePayload`) with `ServerPlayNetworking.canSend` so unmodded vanilla clients can join, respawn, and toggle magnet state cleanly on dedicated servers without channel errors while modded clients retain keybind/HUD sync.
+
 ## [1.3.19+26.3] - 2026-12-03
 
 ### Changed

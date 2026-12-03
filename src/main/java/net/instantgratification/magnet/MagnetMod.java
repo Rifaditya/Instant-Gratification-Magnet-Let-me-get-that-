@@ -8,6 +8,7 @@ import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.instantgratification.magnet.config.MagnetConfig;
 import net.instantgratification.magnet.registry.ModGameRules;
+import net.minecraft.server.level.ServerPlayer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -37,7 +38,7 @@ public class MagnetMod implements ModInitializer {
         net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
             boolean isEnabled = ((IMagnetPlayer) handler.player).ig_magnet$isMagnetEnabled();
             MagnetDebugLogger.log("MagnetMod: Player %s (%s) joined. Syncing enabled=%b", handler.player.getScoreboardName(), handler.player.getUUID(), isEnabled);
-            ServerPlayNetworking.send(handler.player, new MagnetTogglePayload(isEnabled));
+            syncMagnetState(handler.player, isEnabled);
         });
 
         // Copy player toggle state across death, respawn, and dimension travel
@@ -51,11 +52,27 @@ public class MagnetMod implements ModInitializer {
         net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents.AFTER_RESPAWN.register((oldPlayer, newPlayer, alive) -> {
             boolean isEnabled = ((IMagnetPlayer) newPlayer).ig_magnet$isMagnetEnabled();
             MagnetDebugLogger.log("MagnetMod: AFTER_RESPAWN for %s (%s) enabled=%b", newPlayer.getScoreboardName(), newPlayer.getUUID(), isEnabled);
-            ServerPlayNetworking.send(newPlayer, new MagnetTogglePayload(isEnabled));
+            syncMagnetState(newPlayer, isEnabled);
         });
 
         // Register Commands
         MagnetCommand.register();
+    }
+
+    public static boolean syncMagnetState(ServerPlayer player, boolean enabled) {
+        if (player == null || player.connection == null) {
+            return false;
+        }
+        try {
+            if (!ServerPlayNetworking.canSend(player, MagnetTogglePayload.TYPE)) {
+                MagnetDebugLogger.log("MagnetMod: Skipping S2C sync for unmodded/vanilla client %s (%s)", player.getScoreboardName(), player.getUUID());
+                return false;
+            }
+            ServerPlayNetworking.send(player, new MagnetTogglePayload(enabled));
+            return true;
+        } catch (Exception ignored) {
+            return false;
+        }
     }
 }
 
