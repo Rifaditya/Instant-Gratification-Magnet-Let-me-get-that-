@@ -1,5 +1,17 @@
 # Developer History Ledger: Magnet (Let Me Get That!)
 
+## [1.3.19+26.1.2] - 2026-12-03 - Universal Brigadier Command Suite Migration [BL-MAG-004]
+
+- **Ticket Reference**: [BL-MAG-004] (Master Reference: BL-WS-016)
+- **Scope**: `MagnetCommand.java`, `MagnetConfig.java`, `MagnetCommandTest.java` (MC 26.1.2)
+- **Governance Mandate**: Item 1.7 of the Studio Constitution (`ModCommandDispatcher` + `UniversalCommandRegistry` + `GameRuleCommandBridge`)
+
+### Engineering Changes
+- **UniversalCommandRegistry Migration**: Replaced duplicate raw `CommandRegistrationCallback` subtrees for `/magnet` and `/ig_magnet` with shared `ModCommandDispatcher.registerSuite(...)` registration backed by a single synchronized re-bindable `ensureBridgeBound()` `GameRuleCommandBridge` across all 15 Magnet rules.
+- **2-Way Config & GameRule Sync**: Added `MagnetConfig.reload()`, wired `BRIDGE.setSaveCallback(...)` to copy all 15 `RuleEntry` values into `MagnetConfig.get()` before `MagnetConfig.save()`, and wired `withReloadAction` to reload JSON config and push all 15 live `GameRule` values across `server.getAllLevels()` without recursive save.
+- **Permission & Vanilla-Client Hardening**: Guarded `/magnet debug log` and `/ig_magnet debug log` behind `Commands.hasPermission(Commands.LEVEL_GAMEMASTERS)` while keeping `toggle` and `debug` at `LEVEL_ALL`, and replaced bare `Component.translatable` in `toggle` with `Component.translatableWithFallback`.
+- **Headless Test Expansion**: Expanded `MagnetCommandTest.java` with `ModCommandDispatcher.clearForTesting()` isolation, 9-subcommand AST verification, `LEVEL_ALL` vs `LEVEL_GAMEMASTERS` permission checks, 15-key bridge coverage, saturation/parse-error tests, `saveCallback`/`resetToDefaults`, and source hygiene assertions.
+
 ## [1.3.17+26.1.2] - 2026-10-20 - Multi-Era Anchor Port to MC 26.1.2 [BL-MAG-007]
 
 - **Ticket Reference**: [BL-MAG-007]
