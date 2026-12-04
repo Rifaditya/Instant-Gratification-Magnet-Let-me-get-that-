@@ -33,10 +33,8 @@ dependencies {
 
     // Optional GUI Dependencies (compile-only required, runtime-optional for players)
     compileOnly "dev.isxander:yet-another-config-lib:3.9.5+26.2-fabric"
-    runtimeOnly "dev.isxander:yet-another-config-lib:3.9.5+26.2-fabric"
 
     compileOnly "com.terraformersmc:modmenu:18.0.0-beta.1"
-    runtimeOnly "com.terraformersmc:modmenu:18.0.0-beta.1"
     testImplementation "com.terraformersmc:modmenu:18.0.0-beta.1"
 
     testImplementation platform('org.junit:junit-bom:5.10.2')
@@ -116,7 +114,7 @@ tasks.register('archiveReleaseJar') {
         // 2. Dynamic Modrinth Profile Sync (Strictly matching target Minecraft version)
         def targetProfiles = mcVer.startsWith("26.3") ? [
             file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/26.3/mods"),
-            file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.3ish/mods")
+            file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.3/mods")
         ] : mcVer.startsWith("26.2") ? [
             file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.2 (1)/mods"),
             file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.x test the latest/mods")
