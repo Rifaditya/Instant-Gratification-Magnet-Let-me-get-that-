@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.21+26.3] - 2026-12-04
+
+### Changed
+- **Minecraft Dependency Pinning**: Pinned the Minecraft dependency range to >=26.3- <26.4- ahead of the Anchor 7 26.x rolling branch split.
+
+### Fixed
+- **Optional GUI Classpath Safety**: Removed runtimeOnly YACL and ModMenu dev classpath pins in build.gradle so headless and dedicated server runs boot cleanly without runtime GUI dependency conflicts.
+
 ## [1.3.20+26.3] - 2026-12-03
 
 ### Fixed
