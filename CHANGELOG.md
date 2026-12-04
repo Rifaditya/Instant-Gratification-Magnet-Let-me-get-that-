@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.21+26.x] - 2026-12-04
+
+### Added
+- **Anchor 7 Rolling Channel**: Scaffolded the rolling 26.x channel targeting Minecraft >=26.3- with Java 25, Fabric Loom 1.15.5, and dedicated MC 26.x distribution routing.
+
 ## [1.3.21+26.3] - 2026-12-04
 
 ### Changed

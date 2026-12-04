@@ -92,7 +92,9 @@ tasks.register('archiveReleaseJar') {
     dependsOn 'build'
     doLast {
         def mcVer = project.hasProperty('minecraft_version') ? project.minecraft_version.toString() : ""
-        def targetSubdir = mcVer.startsWith("26.3") ? "MC 26.3" :
+        def isRolling26x = project.hasProperty('mod_version') && project.mod_version.toString().contains('+26.x')
+        def targetSubdir = isRolling26x ? "MC 26.x" :
+                           mcVer.startsWith("26.3") ? "MC 26.3" :
                            mcVer.startsWith("26.2") ? "MC 26.2" :
                            mcVer.startsWith("26.1") ? "MC 26.1" :
                            mcVer.startsWith("1.21.11") ? "MC 1.21.11" :
@@ -112,7 +114,9 @@ tasks.register('archiveReleaseJar') {
         }
 
         // 2. Dynamic Modrinth Profile Sync (Strictly matching target Minecraft version)
-        def targetProfiles = mcVer.startsWith("26.3") ? [
+        def targetProfiles = isRolling26x ? [
+            file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.x test the latest/mods")
+        ] : mcVer.startsWith("26.3") ? [
             file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/26.3/mods"),
             file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.3/mods")
         ] : mcVer.startsWith("26.2") ? [
