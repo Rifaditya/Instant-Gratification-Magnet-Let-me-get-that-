@@ -48,4 +48,4 @@ You can also donate directly to help cover hosting and development costs. Every 
 
 ## License
 
-GPL-3.0-or-later
+Dasik Source-on-Request License ([DSRL v1.0](https://rifaditya.github.io/DSRL/license.html))
