@@ -12,7 +12,7 @@
     "sources": "https://github.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-",
     "issues": "https://github.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-/issues"
   },
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "icon": "assets/magnet/icon.png",
   "environment": "*",
   "entrypoints": {

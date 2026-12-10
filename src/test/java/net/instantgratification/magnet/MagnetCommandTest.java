@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.magnet;
 
 import com.mojang.brigadier.CommandDispatcher;
@@ -297,8 +296,8 @@ class MagnetCommandTest {
         assertTrue(Files.exists(cmdPath), "MagnetCommand.java must exist");
         String content = Files.readString(cmdPath, StandardCharsets.UTF_8);
 
-        assertTrue(content.startsWith("// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3"),
-                "MagnetCommand.java must start with GPLv3 header");
+        assertFalse((content).startsWith("// Copyright") || (content).contains("GNU GPLv3"),
+                "MagnetCommand.java must omit stale GPLv3 header");
         assertFalse(content.contains("net.minecraft.client."),
                 "MagnetCommand.java must contain zero client imports");
         assertFalse(content.contains("Component.translatable("),
