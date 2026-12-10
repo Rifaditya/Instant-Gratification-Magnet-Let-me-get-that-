@@ -60,7 +60,7 @@ All settings are configured in-game via the vanilla **Edit Game Rules** screen u
 
 ## 💖 Support the Project
 
-Keeping this mod open-source, up-to-date, and completely free takes a massive amount of time and dedication. If you like the mod, please support me!
+Keeping this mod source-available, up-to-date, and completely free takes a massive amount of time and dedication. If you like the mod, please support me!
 
 - **Download on Modrinth**: [Modrinth Page](https://modrinth.com/mod/instant-gratification-magnet,-let-me-get-that!)
 - **Download on CurseForge**: [CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/instant-gratification-magnet-let-me-get-that)
