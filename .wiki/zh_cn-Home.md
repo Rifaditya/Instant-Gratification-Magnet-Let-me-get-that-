@@ -89,4 +89,4 @@
 
 ## ⚖️ 许可协议与版权归属
 
-由 **Dasik (Rifaditya)** 基于 **Dasik Source-on-Request License (DSRL v1.0)** 开源协议开发维护。完整条款与法律授权请参阅代码仓库中的 `LICENSE` 文件。
+由 **Dasik (Rifaditya)** 基于 **Dasik Source-on-Request License (DSRL v1.0)** 源码可用协议开发维护。完整条款与法律授权请参阅代码仓库中的 `LICENSE` 文件。
