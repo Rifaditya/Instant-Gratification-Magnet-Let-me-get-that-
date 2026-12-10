@@ -3,7 +3,7 @@
 <p align="left">
     <img src="https://img.shields.io/badge/Minecraft-1.21.1-brightgreen?style=for-the-badge" alt="Minecraft 1.21.1">
     <img src="https://img.shields.io/badge/Language-Java_21-orange?style=for-the-badge&logo=java" alt="Java 21">
-    <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License">
+    <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge" alt="License DSRL v1.0"></a>
 </p>
 
 > **"If you can see it, you should have it."**
@@ -73,4 +73,4 @@ Keeping this mod open-source, up-to-date, and completely free takes a massive am
 
 ## 📜 License
 
-Licensed under **GNU General Public License v3.0** (`GPL-3.0-or-later`).
+Licensed under [**DSRL v1.0**](https://rifaditya.github.io/DSRL/license.html).

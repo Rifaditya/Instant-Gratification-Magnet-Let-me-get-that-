@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 // Verified against: CustomPacketPayload.java (1.21.1)
 package net.instantgratification.magnet;
 
