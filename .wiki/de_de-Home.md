@@ -89,4 +89,4 @@ Für eine detaillierte Aufschlüsselung von Toolchains, Abhängigkeitsmatrizen, 
 
 ## ⚖️ Lizenz & Danksagung
 
-Entwickelt von **Dasik (Rifaditya)** unter der **GNU General Public License v3.0 (GPLv3)**. Siehe `LICENSE` für die vollständigen Bedingungen und rechtlichen Genehmigungen.
+Entwickelt von **Dasik (Rifaditya)** unter der **Dasik Source-on-Request License (DSRL v1.0)**. Siehe `LICENSE` für die vollständigen Bedingungen und rechtlichen Genehmigungen.
