@@ -89,4 +89,4 @@ Pour une analyse détaillée des chaînes d'outils, des matrices de dépendances
 
 ## ⚖️ Licence & Attribution
 
-Développé par **Dasik (Rifaditya)** sous licence **GNU General Public License v3.0 (GPLv3)**. Consultez le fichier `LICENSE` pour connaître l'intégralité des termes et autorisations légales.
+Développé par **Dasik (Rifaditya)** sous licence **Dasik Source-on-Request License (DSRL v1.0)**. Consultez le fichier `LICENSE` pour connaître l'intégralité des termes et autorisations légales.

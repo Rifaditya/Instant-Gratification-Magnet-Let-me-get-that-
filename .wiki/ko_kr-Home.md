@@ -89,4 +89,4 @@
 
 ## ⚖️ 라이선스 및 저작권 안내
 
-**Dasik (Rifaditya)** 가 개발하였으며 **GNU General Public License v3.0 (GPLv3)** 하에 배포됩니다. 자세한 이용 약관 및 법적 권한은 프로젝트의 `LICENSE` 파일을 확인하세요.
+**Dasik (Rifaditya)** 가 개발하였으며 **Dasik Source-on-Request License (DSRL v1.0)** 하에 배포됩니다. 자세한 이용 약관 및 법적 권한은 프로젝트의 `LICENSE` 파일을 확인하세요.
