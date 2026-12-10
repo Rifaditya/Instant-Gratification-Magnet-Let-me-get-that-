@@ -91,4 +91,4 @@ Para uma análise detalhada das toolchains, matrizes de dependência, locais de 
 
 ## ⚖️ Licença & Atribuição
 
-Desenvolvido por **Dasik (Rifaditya)** sob a licença **GNU General Public License v3.0 (GPLv3)**. Consulte `LICENSE` para obter os termos e permissões legais completos.
+Desenvolvido por **Dasik (Rifaditya)** sob a licença **Dasik Source-on-Request License (DSRL v1.0)**. Consulte `LICENSE` para obter os termos e permissões legais completos.

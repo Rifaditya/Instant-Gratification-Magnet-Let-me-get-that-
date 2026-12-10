@@ -89,4 +89,4 @@
 
 ## ⚖️ 授權協議與署名
 
-由 **Dasik (Rifaditya)** 基於 **GNU General Public License v3.0 (GPLv3)** 開發維護。請參閱源碼倉庫中的 `LICENSE` 檔案獲取完整的授權條款與法律許可。
+由 **Dasik (Rifaditya)** 基於 **Dasik Source-on-Request License (DSRL v1.0)** 開發維護。請參閱源碼倉庫中的 `LICENSE` 檔案獲取完整的授權條款與法律許可。
