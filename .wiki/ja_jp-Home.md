@@ -89,4 +89,4 @@
 
 ## ⚖️ ライセンスと帰属
 
-本 MOD は **GNU General Public License v3.0 (GPLv3)** の下で **Dasik (Rifaditya)** により開発されています。利用条件および法的許諾の詳細は `LICENSE` ファイルを参照してください。
+本 MOD は **Dasik Source-on-Request License (DSRL v1.0)** の下で **Dasik (Rifaditya)** により開発されています。利用条件および法的許諾の詳細は `LICENSE` ファイルを参照してください。

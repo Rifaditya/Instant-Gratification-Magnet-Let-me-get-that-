@@ -89,4 +89,4 @@ Untuk rincian mendalam tentang toolchain, matriks dependensi, lokasi penyimpanan
 
 ## ⚖️ Lisensi & Atribusi
 
-Dikembangkan oleh **Dasik (Rifaditya)** di bawah lisensi **GNU General Public License v3.0 (GPLv3)**. Lihat `LICENSE` untuk ketentuan hukum dan perizinan lengkap.
+Dikembangkan oleh **Dasik (Rifaditya)** di bawah lisensi **Dasik Source-on-Request License (DSRL v1.0)**. Lihat `LICENSE` untuk ketentuan hukum dan perizinan lengkap.

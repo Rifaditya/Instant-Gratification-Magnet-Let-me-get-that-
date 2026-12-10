@@ -89,4 +89,4 @@ Para un desglose en profundidad de cadenas de herramientas, matrices de dependen
 
 ## ⚖️ Licencia y Atribución
 
-Desarrollado por **Dasik (Rifaditya)** bajo la **Licencia Pública General de GNU v3.0 (GNU GPLv3)**. Consulta el archivo `LICENSE` para conocer los términos completos y los permisos legales.
+Desarrollado por **Dasik (Rifaditya)** bajo la **Dasik Source-on-Request License (DSRL v1.0)**. Consulta el archivo `LICENSE` para conocer los términos completos y los permisos legales.
