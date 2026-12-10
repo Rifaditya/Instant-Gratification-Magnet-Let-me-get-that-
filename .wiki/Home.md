@@ -89,4 +89,4 @@ For an in-depth breakdown of toolchains, dependency matrices, archive storage lo
 
 ## ⚖️ License & Attribution
 
-Developed by **Dasik (Rifaditya)** under the **GNU General Public License v3.0 (GPLv3)**. See `LICENSE` for complete terms and legal permissions.
+Developed by **Dasik (Rifaditya)** under the **Dasik Source-on-Request License (DSRL v1.0)**. See `LICENSE` for complete terms and legal permissions.
