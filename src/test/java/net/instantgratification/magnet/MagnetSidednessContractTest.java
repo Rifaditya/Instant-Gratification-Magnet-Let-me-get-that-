@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.magnet;
 
 import net.minecraft.server.level.ServerPlayer;
@@ -41,8 +40,8 @@ class MagnetSidednessContractTest {
                 String normalized = file.toString().replace('\\', '/');
                 String content = Files.readString(file, StandardCharsets.UTF_8);
 
-                assertTrue(content.startsWith("// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3"),
-                        "Missing GPLv3 license header on line 1 in: " + normalized);
+                assertFalse((content).startsWith("// Copyright") || (content).contains("GNU GPLv3"),
+                        "Stale per-file copyright/license header on line 1 in: " + normalized);
 
                 // Exclude client package and client classes
                 if (normalized.contains("/client/") || normalized.endsWith("MagnetModClient.java")) {
