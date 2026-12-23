@@ -97,7 +97,7 @@ class MagnetCommandTest {
         ModCommandDispatcher.clearForTesting();
         MagnetCommand.register();
         dispatcher = new CommandDispatcher<>();
-        CommandRegistrationCallback.EVENT.invoker().register(dispatcher, null, null);
+        ModCommandDispatcher.dispatchAll(dispatcher, null, null);
     }
 
     @AfterAll

@@ -1,55 +1,55 @@
 {
-  "schemaVersion": 1,
-  "id": "ig_magnet",
-  "version": "${version}",
-  "name": "Magnet, Let me get that!",
-  "description": "Magnet, Let me get that. An intrinsic item vacuum with LOS-aware magnetism for the modern player.",
-  "authors": [
-    "DasikIgaijin"
-  ],
-  "contact": {
-    "homepage": "https://modrinth.com/mod/instant-gratification-magnet,-let-me-get-that!",
-    "sources": "https://github.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-",
-    "issues": "https://github.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-/issues"
-  },
-  "license": "DSRL-1.0",
-  "icon": "assets/magnet/icon.png",
-  "environment": "*",
-  "entrypoints": {
-    "main": [
-      "net.instantgratification.magnet.MagnetMod"
+    "schemaVersion": 1,
+    "id": "ig_magnet",
+    "version": "${version}",
+    "name": "Magnet, Let me get that!",
+    "description": "Magnet, Let me get that. An intrinsic item vacuum with LOS-aware magnetism for the modern player.",
+    "authors": [
+        "DasikIgaijin"
     ],
-    "client": [
-      "net.instantgratification.magnet.MagnetModClient"
-    ],
-    "modmenu": [
-      "net.instantgratification.magnet.config.ModMenuIntegration"
-    ]
-  },
-  "mixins": [
-    "magnet.mixins.json"
-  ],
-  "depends": {
-    "fabricloader": ">=0.19.5",
-    "minecraft": ">=26.3- <26.4-",
-    "java": ">=25",
-    "fabric-api": "*",
-    "dasik-library": ">=1.11.0"
-  },
-  "suggests": {
-    "yet-another-config-lib": "*",
-    "modmenu": "*"
-  },
-  "custom": {
-    "modrinth": {
-      "projectId": "VliM7tyU",
-      "slug": "instant-gratification-magnet,-let-me-get-that!"
+    "contact": {
+        "homepage": "https://modrinth.com/mod/instant-gratification-magnet,-let-me-get-that!",
+        "sources": "https://github.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-",
+        "issues": "https://github.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-/issues"
     },
-    "modmenu": {
-      "links": {
-        "modmenu.donate": "https://ko-fi.com/dasikigaijin",
-        "modmenu.kofi": "https://ko-fi.com/dasikigaijin"
-      }
+    "license": "DSRL-1.0",
+    "icon": "assets/magnet/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "net.instantgratification.magnet.MagnetMod"
+        ],
+        "client": [
+            "net.instantgratification.magnet.MagnetModClient"
+        ],
+        "modmenu": [
+            "net.instantgratification.magnet.config.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "magnet.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "minecraft": ">=26.4- <26.5-",
+        "java": ">=25",
+        "fabric-api": "*",
+        "dasik-library": ">=1.13.1"
+    },
+    "suggests": {
+        "yet-another-config-lib": "*",
+        "modmenu": "*"
+    },
+    "custom": {
+        "modrinth": {
+            "projectId": "VliM7tyU",
+            "slug": "instant-gratification-magnet,-let-me-get-that!"
+        },
+        "modmenu": {
+            "links": {
+                "modmenu.donate": "https://ko-fi.com/dasikigaijin",
+                "modmenu.kofi": "https://ko-fi.com/dasikigaijin"
+            }
+        }
     }
-  }
 }

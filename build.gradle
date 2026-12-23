@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.15.5'
+    id 'net.fabricmc.fabric-loom' version '1.20.2'
     id 'maven-publish'
 }
 
@@ -26,7 +26,7 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 
-    implementation ("net.dasik.social:dasik-library:${project.dasik_library_version}") {
+    implementation ("net.dasik.social:dasik-library-fabric:${project.dasik_library_version}:fabric") {
         exclude group: "net.fabricmc.fabric-api"
         exclude group: "net.fabricmc"
     }
@@ -73,6 +73,13 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 jar {
+    manifest {
+        attributes(
+            'License': 'DSRL v1.0',
+            'Implementation-License': 'DSRL-1.0',
+            'License-URL': 'https://github.com/Rifaditya/dasik-license/blob/main/DSRL-1.0.md'
+        )
+    }
     from("LICENSE") {
         rename { "${it}_${project.archives_base_name}" }
     }
@@ -92,7 +99,7 @@ tasks.register('archiveReleaseJar') {
     dependsOn 'build'
     doLast {
         def mcVer = project.hasProperty('minecraft_version') ? project.minecraft_version.toString() : ""
-        def targetSubdir = mcVer.startsWith("26.3") ? "MC 26.3" :
+        def targetSubdir = mcVer.startsWith("26.3") ? "MC 26.4.1" :
                            mcVer.startsWith("26.2") ? "MC 26.2" :
                            mcVer.startsWith("26.1") ? "MC 26.1" :
                            mcVer.startsWith("1.21.11") ? "MC 1.21.11" :
@@ -113,8 +120,8 @@ tasks.register('archiveReleaseJar') {
 
         // 2. Dynamic Modrinth Profile Sync (Strictly matching target Minecraft version)
         def targetProfiles = mcVer.startsWith("26.3") ? [
-            file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/26.3/mods"),
-            file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.3/mods")
+            file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/26.4.1/mods"),
+            file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.4.1/mods")
         ] : mcVer.startsWith("26.2") ? [
             file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.2 (1)/mods"),
             file("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.x test the latest/mods")

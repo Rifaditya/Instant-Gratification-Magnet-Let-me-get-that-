@@ -9,6 +9,7 @@ import net.dasik.social.api.command.UniversalCommandRegistry;
 import net.dasik.social.api.vision.PlayerVisionTracker;
 import net.instantgratification.magnet.config.MagnetConfig;
 import net.instantgratification.magnet.registry.ModGameRules;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
@@ -94,15 +95,15 @@ public class MagnetCommand {
                 .withReloadAction(MagnetCommand::syncConfigReloadToBridgeAndServer)
                 .withCustomSubcommand(
                         Commands.literal("toggle")
-                                .requires(Commands.hasPermission(Commands.LEVEL_ALL))
+                                .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_ALL))
                                 .executes(context -> toggleMagnet(context.getSource()))
                 )
                 .withCustomSubcommand(
                         Commands.literal("debug")
-                                .requires(Commands.hasPermission(Commands.LEVEL_ALL))
+                                .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_ALL))
                                 .executes(context -> debugMagnet(context.getSource()))
                                 .then(Commands.literal("log")
-                                        .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
+                                        .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS))
                                         .executes(context -> toggleDebugLogging(context.getSource())))
                 );
     }

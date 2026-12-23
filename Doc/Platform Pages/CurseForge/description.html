@@ -1,89 +1,47 @@
 <p align="center">
   <a href="https://discord.gg/EV99bgAFqb"><img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join Discord"></a>
   <a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&amp;logo=fabric" alt="Requires Fabric API"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/dasik-libary"><img src="https://img.shields.io/badge/Requires-Dasik_Library_%3E%3D1.11.0-purple?style=for-the-badge" alt="Requires Dasik Library"></a>
-  <img src="https://img.shields.io/badge/Environment-Server_%26_Client-success?style=for-the-badge" alt="Server &amp; Client">
-  <img src="https://img.shields.io/badge/Language-Java_25-orange?style=for-the-badge&amp;logo=java" alt="Java 25">
-  <img src="https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge" alt="License DSRL v1.0">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/dasik-libary"><img src="https://img.shields.io/badge/Requires-Dasik_Library-purple?style=for-the-badge" alt="Requires Dasik Library"></a>
+  <img src="https://img.shields.io/badge/Environment-Server_&amp;_Client-success?style=for-the-badge" alt="Server &amp; Client">
+  <img src="https://img.shields.io/badge/Language-Java_17_to_25-orange?style=for-the-badge&amp;logo=java" alt="Java 17 to 25">
+  <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge" alt="License DSRL v1.0"></a>
+  <img src="https://img.shields.io/badge/Minecraft-1.20.1_to_26.3-brightgreen?style=for-the-badge" alt="Minecraft 1.20.1 to 26.3">
 </p>
-<h2>🧲 Magnet (Let Me Get That!)</h2>
-<blockquote><p><strong>"If You Can See It, You Should Have It. Pure Magnetic Suction at Your Command."</strong></p></blockquote>
-<blockquote><p><strong>1 Jar 1 Version Policy:</strong> I build <strong>1 dedicated JAR for each Minecraft version</strong> (e.g. MC 26.2, MC 26.3). Please download the exact build that matches your Minecraft installation. <strong>Required Dependencies:</strong> Fabric API + <a href="https://www.curseforge.com/minecraft/mc-mods/dasik-libary">Dasik Library</a> <code>>=1.11.0</code></p></blockquote>
-<p>Tired of watching your mined diamonds tumble into lava? Tired of swimming through water streams or digging through dirt piles just to retrieve scattered mob drops?</p>
-<p><strong>Magnet (Let Me Get That!)</strong> gives your player intrinsic magnetic attraction — a seamless, configurable vacuum field that draws ground items and XP orbs straight to you. No trinkets to equip, no batteries to charge, no inventory restrictions. Pure, effortless convenience.</p>
-<p>Part of the <strong>Instant Gratification Collection</strong> — mods that respect your time.</p>
+<h2>Magnet (Let Me Get That!)</h2>
+<blockquote><p><strong>"Intrinsic player item and XP magnet with line-of-sight checks, noclip phasing, and per-player toggle."</strong></p></blockquote>
+<p><strong>Magnet (Let Me Get That!)</strong> gives each player an innate magnetic pickup radius for dropped items and experience orbs without occupying inventory or trinket slots.</p>
+<p>Part of the <strong>Instant Gratification Collection</strong> — mods designed to streamline survival gameplay.</p>
+<blockquote><p><strong>1 Jar 1 Version Policy &amp; Dependencies:</strong> - <strong>1 Jar 1 Version Policy:</strong> I build <strong>1 dedicated JAR for each Minecraft version</strong> (<code>1.20.1</code>, <code>1.21.1</code>, <code>1.21.11</code>, <code>26.1.2</code>, <code>26.2</code>, <code>26.3</code>). Download the exact build matching your Minecraft installation. - <strong>Required Dependencies:</strong> Requires <strong><a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api">Fabric API</a></strong> and <strong><a href="https://www.curseforge.com/minecraft/mc-mods/dasik-libary">Dasik Library</a></strong> (<code>&gt;=1.4.0</code> on <code>1.20.1</code>–<code>1.21.11</code>, <code>&gt;=1.11.0</code> on <code>26.1.2</code>–<code>26.3</code>). - <strong>Optional Client GUI:</strong> Install <strong><a href="https://www.curseforge.com/minecraft/mc-mods/modmenu">ModMenu</a></strong> and <strong><a href="https://www.curseforge.com/minecraft/mc-mods/yacl">YetAnotherConfigLib (YACL v3)</a></strong> for graphical config editing.</p></blockquote>
 <hr>
-<h2>✨ Features</h2>
-<h3>🧲 The Intrinsic Vacuum Field</h3>
+<h2>Features</h2>
+<h3>Intrinsic Vacuum Field</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-/main/images/2026-02-16_11.53.38.png" alt="Items being vacuumed to player" width="85%"><br>
-  <em>Smooth suction drawing dropped items directly toward the player</em><br><br>
+  <em>Dropped items pulled toward the player within the configured magnetic range</em><br><br>
   <img src="https://raw.githubusercontent.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-/main/images/2026-02-16_11.53.41.png" alt="Items phasing through solid obstacles" width="85%"><br>
-  <em>Noclip mode: items phase through solid blocks and walls to reach you</em>
+  <em>Noclip mode lets attracted items pass through solid blocks</em>
 </p>
 <ul>
-  <li><strong>No Equipment Needed</strong> — Magnetism is an innate player capability. Keep your off-hand free for shields, torches, and weapons.</li>
-  <li><strong>Phase Shifting (NoClip)</strong> — With noclip enabled (default: on), items glide directly through solid terrain into your inventory. No more items stuck behind trees or under stairs.</li>
-  <li><strong>Line of Sight (LOS) Physics</strong> — By default, magnetism respects Line of Sight. Items behind solid dungeon walls remain undisturbed until you explore and see them.</li>
-  <li><strong>Smooth Acceleration</strong> — Items accelerate towards you with configurable speed and acceleration curves, not snapping instantly.</li>
-  <li><strong>Experience Orb Vacuum</strong> — XP orbs obey the same magnetic pull (default: on). Zero lost XP after boss battles and farm harvests.</li>
+  <li><strong>No Item Slot Required:</strong> Works as an intrinsic player toggle (<code>ig_magnet_enabled</code> stored in player NBT across deaths and dimensions).</li>
+  <li><strong>Phase Shifting (NoClip):</strong> With <code>ig:magnet_noclip</code> enabled (<code>true</code> default), pulled items pass directly through solid blocks.</li>
+  <li><strong>Line-of-Sight Checks:</strong> Respects line of sight (<code>ig:magnet_los_only</code> <code>true</code> default) with separate toggles for transparent blocks, flora, and block entities, plus <code>ig:magnet_keep_moving_if_unseen</code>.</li>
+  <li><strong>Configurable Flight vs. Instant Pickup:</strong> Moves items toward the player (<code>ig:magnet_speed</code> <code>80</code>, <code>ig:magnet_acceleration</code> <code>10</code>), or teleports drops immediately when <code>ig:magnet_instant</code> is <code>true</code>.</li>
+  <li><strong>Experience Orb Attraction:</strong> Pulls nearby XP orbs when <code>ig:magnet_affects_xp</code> is <code>true</code>.</li>
 </ul>
-<h3>🎮 Personal Player Toggle &amp; Keybinding</h3>
+<h3>Personal Toggle &amp; Keybinding</h3>
 <ul>
-  <li><strong>Keybinding</strong>: Press <strong><code>\</code> (Backslash)</strong> in-game (rebindable in Controls menu) to toggle your personal magnetic field on or off instantly.</li>
-  <li><strong>Chat Commands</strong>: <code>/magnet toggle</code> or <code>/ig_magnet toggle</code></li>
-  <li><strong>Persistent State</strong>: Your personal toggle is saved into player data and survives deaths, dimension transitions, and server reboots.</li>
-  <li><strong>Action Bar Feedback</strong>: Toggling shows a clean HUD overlay confirming your magnet's state.</li>
+  <li><strong>Keybind:</strong> Press <strong><code>\</code> (Backslash)</strong> in-game (rebindable via Controls -> <code>key.ig_magnet.toggle</code>) to toggle your personal magnet.</li>
+  <li><strong>Commands:</strong> Run <code>/magnet toggle</code> or <code>/ig_magnet toggle</code> (<code>1.3.18</code> / <code>1.0.1</code> public releases support <code>toggle</code>, <code>debug</code>, and <code>debug log</code>; upcoming <code>1.3.19+</code> adds <code>help</code>, <code>status</code>, <code>get</code>, <code>set</code>, <code>reset</code>, and <code>reload</code>).</li>
 </ul>
-<h3>⚡ Instant Teleport Pickup Mode</h3>
-<p>Enable <code>ig:magnet_instant true</code> to skip the travel animation entirely — items teleport directly into your inventory the moment they enter your magnetic radius.</p>
-<h3>✨ Cosmetic Particle Trails &amp; Lag Guard</h3>
+<h3>Particle Trails &amp; Source Cap</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Rifaditya/Instant-Gratification-Magnet-Let-me-get-that-/main/images/2026-02-16_11.32.18.png" alt="Cosmetic particle trails on magnetized items" width="85%"><br>
-  <em>Particle trails tracing magnetized item flight paths</em>
+  <em>Electric spark particle trails following magnetized items</em>
 </p>
-<p>Particle trails trace the flight path of magnetized loot (default: 1 particle/tick per item, max 5 simultaneous particle sources). Both particle count and max sources are GameRule-tunable to prevent lag on busy servers.</p>
-<h3>🔍 Advanced Line-of-Sight Configuration</h3>
-<p>Fine-tune what blocks LOS raycasting:</p>
-<table>
-  <thead>
-    <tr>
-      <th>Setting</th>
-      <th>Default</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>ig:magnet_los_only</code></td>
-      <td><code>true</code></td>
-      <td>Requires line of sight to attract items</td>
-    </tr>
-    <tr>
-      <td><code>ig:magnet_keep_moving_if_unseen</code></td>
-      <td><code>true</code></td>
-      <td>Items keep momentum if LOS breaks mid-flight</td>
-    </tr>
-    <tr>
-      <td><code>ig:magnet_blocked_by_transparent</code></td>
-      <td><code>false</code></td>
-      <td>Glass &amp; transparent blocks block LOS</td>
-    </tr>
-    <tr>
-      <td><code>ig:magnet_blocked_by_flora</code></td>
-      <td><code>false</code></td>
-      <td>Grass &amp; flowers block LOS</td>
-    </tr>
-    <tr>
-      <td><code>ig:magnet_blocked_by_block_entities</code></td>
-      <td><code>false</code></td>
-      <td>Chests &amp; block entities block LOS</td>
-    </tr>
-  </tbody>
-</table>
+<p>Spawns <code>ELECTRIC_SPARK</code> particles every <code>4</code> ticks up to <code>ig:magnet_particle_count</code> per item (<code>1</code> default) and <code>ig:magnet_max_particle_sources</code> concurrent sources (<code>5</code> default).</p>
 <hr>
-<h2>🎮 GameRule Reference</h2>
-<p>Configure the magnet in-game with <code>/gamerule <key> <value></code>. No server restart needed.</p>
+<h2>Native GameRules &amp; Configuration</h2>
+<blockquote><p><strong>Config vs. In-Game GameRules:</strong> <code>config/ig_magnet.json</code> defines defaults for newly created worlds (and YACL singleplayer editing). In existing worlds, adjust settings live via <strong>Edit Game Rules</strong> or <code>/gamerule</code>.</p></blockquote>
 <table>
   <thead>
     <tr>
@@ -98,157 +56,142 @@
       <td><code>ig:magnet_enabled</code></td>
       <td><code>Boolean</code></td>
       <td><code>true</code></td>
-      <td>Master on/off toggle for the entire server</td>
+      <td>Global server toggle for Magnet.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_range</code></td>
       <td><code>Integer</code></td>
       <td><code>12</code></td>
-      <td>Block radius the magnet attracts items from</td>
+      <td>Attraction radius in blocks (<code>&gt;= 1</code>).</td>
     </tr>
     <tr>
       <td><code>ig:magnet_noclip</code></td>
       <td><code>Boolean</code></td>
       <td><code>true</code></td>
-      <td>Items phase through solid blocks</td>
+      <td>Allows attracted items to pass through solid blocks.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_affects_xp</code></td>
       <td><code>Boolean</code></td>
       <td><code>true</code></td>
-      <td>Also attract XP orbs</td>
+      <td>Attracts nearby experience orbs.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_instant</code></td>
       <td><code>Boolean</code></td>
       <td><code>false</code></td>
-      <td>Instant teleport pickup (skips flight animation)</td>
+      <td>Enables instant pickup inside range via <code>Player.aiStep</code>.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_speed</code></td>
       <td><code>Integer</code></td>
       <td><code>80</code></td>
-      <td>Speed at which items fly toward the player</td>
+      <td>Velocity factor for magnetized items.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_acceleration</code></td>
       <td><code>Integer</code></td>
       <td><code>10</code></td>
-      <td>How quickly items reach maximum speed</td>
+      <td>Acceleration rate toward max magnet speed.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_particles</code></td>
       <td><code>Boolean</code></td>
       <td><code>true</code></td>
-      <td>Show particle trails on magnetized items</td>
+      <td>Toggles cosmetic spark trails on attracted items.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_particle_count</code></td>
       <td><code>Integer</code></td>
       <td><code>1</code></td>
-      <td>Particles spawned per item per tick</td>
+      <td>Particle count per emission (<code>&gt;= 0</code>).</td>
     </tr>
     <tr>
       <td><code>ig:magnet_max_particle_sources</code></td>
       <td><code>Integer</code></td>
       <td><code>5</code></td>
-      <td>Max simultaneous particle sources (lag guard)</td>
+      <td>Max simultaneous item particle trails (<code>&gt;= 0</code>).</td>
     </tr>
     <tr>
       <td><code>ig:magnet_los_only</code></td>
       <td><code>Boolean</code></td>
       <td><code>true</code></td>
-      <td>Require line of sight to attract items</td>
+      <td>Requires line of sight before attracting items.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_keep_moving_if_unseen</code></td>
       <td><code>Boolean</code></td>
       <td><code>true</code></td>
-      <td>Items keep momentum when LOS breaks</td>
+      <td>Keeps attracting if line of sight breaks mid-flight.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_blocked_by_transparent</code></td>
       <td><code>Boolean</code></td>
       <td><code>false</code></td>
-      <td>Transparent blocks block LOS</td>
+      <td>Makes glass/transparent blocks block LOS checks.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_blocked_by_flora</code></td>
       <td><code>Boolean</code></td>
       <td><code>false</code></td>
-      <td>Grass &amp; flowers block LOS</td>
+      <td>Makes grass and flowers block LOS checks.</td>
     </tr>
     <tr>
       <td><code>ig:magnet_blocked_by_block_entities</code></td>
       <td><code>Boolean</code></td>
       <td><code>false</code></td>
-      <td>Block entities block LOS</td>
+      <td>Makes chests and block entities block LOS checks.</td>
     </tr>
   </tbody>
 </table>
 <hr>
-<h2>📦 Setup</h2>
+<h2>Setup &amp; Commands</h2>
 <ol>
-  <li>Install <strong>Fabric Loader</strong> and <strong>Fabric API</strong>.</li>
-  <li>Install <strong><a href="https://www.curseforge.com/minecraft/mc-mods/dasik-libary">Dasik Library</a></strong> <code>>=1.11.0</code> (required dependency).</li>
-  <li>Drop <code>ig_magnet-x.y.z+<version>.jar</code> into your <code>mods/</code> folder and launch.</li>
-  <li>The magnet is <strong>on by default</strong> for all players. Each player can toggle their personal state with <code>\</code> or <code>/magnet toggle</code>.</li>
+  <li>Install <strong>Fabric Loader</strong>, <strong><a href="https://www.curseforge.com/minecraft/mc-mods/fabric-api">Fabric API</a></strong>, and <strong><a href="https://www.curseforge.com/minecraft/mc-mods/dasik-libary">Dasik Library</a></strong>.</li>
+  <li>Place <code>ig_magnet-*.jar</code> into your <code>mods/</code> folder.</li>
+  <li>Press <strong><code>\</code></strong> or use <code>/magnet toggle</code> to switch your personal magnet state at any time.</li>
 </ol>
-<h3>Commands</h3>
 <table>
   <thead>
     <tr>
       <th>Command</th>
+      <th>Permission</th>
       <th>Description</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><code>/magnet toggle</code></td>
-      <td>Toggle your personal magnet on or off</td>
+      <td><code>/magnet toggle</code> (or <code>/ig_magnet toggle</code>)</td>
+      <td>All Players</td>
+      <td>Toggles your personal magnetic state.</td>
     </tr>
     <tr>
       <td><code>/magnet debug</code></td>
-      <td>Show debug info: range, LOS status, nearby items</td>
+      <td>All Players</td>
+      <td>Displays magnet range, LOS state, and nearby item info.</td>
     </tr>
     <tr>
       <td><code>/magnet debug log</code></td>
-      <td>Toggle detailed debug file logging to <code>logs/ig_magnet_debug.log</code></td>
-    </tr>
-    <tr>
-      <td><code>/ig_magnet toggle</code></td>
-      <td>Alias for <code>/magnet toggle</code></td>
+      <td>OP (Level 2)</td>
+      <td>Toggles detailed debug logging.</td>
     </tr>
   </tbody>
 </table>
-<h3>Multiplayer Notes</h3>
+<hr>
+<h2>Recommended Sister Mods</h2>
 <ul>
-  <li>Each player's toggle is <strong>independent</strong> — your magnet state does not affect others.</li>
-  <li>Server operators control global range, speed, LOS, and XP attraction via GameRules.</li>
-  <li>Config is stored in <code>config/ig_magnet.json</code>. Install <strong>ModMenu</strong> + <strong>YetAnotherConfigLib</strong> for an in-game GUI.</li>
+  <li><a href="https://www.curseforge.com/minecraft/mc-mods/ig-item-clumps"><strong>Item Clumps</strong></a>: Merges dropped item stacks on the ground to reduce entity counts.</li>
+  <li><a href="https://www.curseforge.com/minecraft/mc-mods/instant-gratification-ore-amplifier"><strong>Ore Amplifier</strong></a>: Scales vanilla and modded ore generation rates in newly generated chunks.</li>
+  <li><a href="https://www.curseforge.com/minecraft/mc-mods/ig-stack-size-adjuster"><strong>Stack Size Adjuster</strong></a>: Raises inventory and container item stack limits.</li>
 </ul>
 <hr>
-<h2>🤝 Recommended Sister Mods</h2>
-<ul>
-  <li>🔵 <a href="https://modrinth.com/mod/ig-item-clumps"><strong>Item Clumps</strong></a> — Condenses scattered ground items into mega-stacks, eliminating entity tick lag before the magnet vacuums them.</li>
-  <li>⛏️ <a href="https://modrinth.com/mod/instant-gratification-ore-amplifier"><strong>Ore Amplifier</strong></a> — Multiplies ore vein yields so your mining trips yield massive hauls.</li>
-  <li>📦 <a href="https://modrinth.com/mod/ig-stack-size-adjuster"><strong>Stack Size Adjuster</strong></a> — Scale inventory slot limits so your inventory never fills while vacuuming drops.</li>
-</ul>
-<hr>
-<h2>🤝 Support &amp; Community</h2>
-<p>I'm an independent solo developer creating lightweight, vanilla-enhancing mods that respect your time. If Magnet saves your loot, consider supporting future development:</p>
+<h2>Support &amp; Credits</h2>
 <p align="center">
-  <a href="https://ko-fi.com/rifaditya"><img src="https://img.shields.io/badge/Ko--fi-Support_on_Ko--fi-F16061?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Support on Ko-fi"></a>
-  <a href="https://sociabuzz.com/rifaditya"><img src="https://img.shields.io/badge/SocioBuzz-Support_Creator-00A651?style=for-the-badge" alt="Support on SocioBuzz"></a>
-  <a href="https://saweria.co/rifaditya"><img src="https://img.shields.io/badge/Saweria-Support_Local-FFA500?style=for-the-badge" alt="Support on Saweria"></a>
+  <a href="https://ko-fi.com/dasikigaijin/tip"><img src="https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Ko-fi"></a>
+  <a href="https://sociabuzz.com/dasikigaijin/tribe"><img src="https://img.shields.io/badge/SocioBuzz-Local_Support-7BB32E?style=for-the-badge" alt="SocioBuzz"></a>
+  <a href="https://saweria.co/DasikIgaijinn"><img src="https://img.shields.io/badge/Saweria-Local_Support-FFA500?style=for-the-badge" alt="Saweria"></a>
 </p>
-<blockquote><p>🇮🇩 Indonesian supporters can use GoPay, OVO, Dana, QRIS, or LinkAja via <strong>Saweria</strong> or <strong>SocioBuzz</strong>!</p></blockquote>
-<p>Join my official Discord community for live development updates, early test builds, and support:</p>
-<ul>
-  <li>💬 <strong>Discord:</strong> https://discord.gg/EV99bgAFqb</li>
-</ul>
-<hr>
-<h2>🗒️ Metadata &amp; Permissions</h2>
+<blockquote><p><strong>Indonesian Users:</strong> SocioBuzz and Saweria support local payment methods (Gopay, OVO, Dana, etc.) if you want to support me without using PayPal or Ko-fi.</p></blockquote>
 <table>
   <thead>
     <tr>
@@ -258,45 +201,29 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>Mod Name</strong></td>
-      <td>Magnet, Let me get that!</td>
+      <td><strong>Creator / Author</strong></td>
+      <td><strong>Dasik</strong> (Rifaditya)</td>
     </tr>
     <tr>
-      <td><strong>Namespace / Mod ID</strong></td>
-      <td><code>ig_magnet</code></td>
+      <td><strong>Community</strong></td>
+      <td><a href="https://discord.gg/EV99bgAFqb">Official Discord</a></td>
+    </tr>
+    <tr>
+      <td><strong>Collection</strong></td>
+      <td>Instant Gratification Collection</td>
     </tr>
     <tr>
       <td><strong>License</strong></td>
-      <td><a href="https://rifaditya.github.io/DSRL/">Dasik Source-on-Request License (DSRL v1.0)</a></td>
+      <td><a href="https://rifaditya.github.io/DSRL/license.html">Dasik Source-on-Request License (DSRL v1.0)</a></td>
     </tr>
     <tr>
-      <td><strong>Side Safety</strong></td>
-      <td>Server &amp; Client</td>
-    </tr>
-    <tr>
-      <td><strong>Required Dependency</strong></td>
-      <td><a href="https://www.curseforge.com/minecraft/mc-mods/dasik-libary">Dasik Library</a> <code>>=1.11.0</code></td>
-    </tr>
-    <tr>
-      <td><strong>Optional</strong></td>
-      <td>ModMenu, YetAnotherConfigLib (in-game GUI)</td>
-    </tr>
-    <tr>
-      <td><strong>Source Code</strong></td>
-      <td>Available on direct request via <a href="https://discord.gg/EV99bgAFqb">Discord</a> or email (<code>dasikigaijinn.dev@gmail.com</code>)</td>
-    </tr>
-    <tr>
-      <td><strong>Issue Tracker</strong></td>
-      <td><a href="https://discord.gg/EV99bgAFqb">Discord Support</a></td>
+      <td><strong>Documentation</strong></td>
+      <td><a href="https://dasik-mc-studio.pages.dev/instant-gratification-magnet,-let-me-get-that!/">Official Studio Docs</a></td>
     </tr>
   </tbody>
 </table>
-<blockquote><p><strong>📦 Modpack Permissions:</strong> You are fully welcome to include this mod in any modpack! The mod file must be downloaded directly through <strong>Modrinth</strong> or <strong>CurseForge</strong>. Re-uploading or redistributing the JAR to third-party sites is strictly prohibited. <strong>🔑 License &amp; Fork Guidelines:</strong> Open-source under <a href="https://rifaditya.github.io/DSRL/"><strong>DSRL v1.0</strong></a>. Fork and create genuine modifications — but keep your project open-source under <strong>DSRL v1.0</strong> with proper attribution. Zero-change re-uploads are forbidden.</p></blockquote>
+<blockquote><p><strong>Modpack Permissions &amp; Distribution:</strong><br> You are welcome to include this mod in any modpack on active official platforms. However, the mod file must be downloaded directly through official distribution channels (<strong>Modrinth</strong> or <strong>CurseForge</strong>). Re-uploading, mirroring, or redistributing the original mod JAR to third-party mirror sites, scraper portals, or unauthorized launchers is prohibited. <br><br> <strong>License &amp; Fork Guidelines (DSRL v1.0):</strong><br> This project is licensed under <a href="https://rifaditya.github.io/DSRL/license.html"><strong>DSRL v1.0</strong></a>. Substantial forks or community ports must credit Dasik (Rifaditya), remain under <strong>DSRL v1.0</strong>, and use a distinct name, ID, and icon.<br> <strong>Zero-change 1:1 re-uploads or clone forks without meaningful functional changes are not permitted.</strong></p></blockquote>
 <hr>
-<div align="center">
-
-<strong>Made with ❤️ for the Minecraft community</strong>
-
-*Part of the Instant Gratification Collection*
-
-</div>
+<p align="center">
+  <strong>Made for the Minecraft community</strong><br>
+  <em>Part of the Instant Gratification Collection</em><br><em>Last updated: December 9, 2026</em><br><em>Description last updated: December 9, 2026</em></p>
